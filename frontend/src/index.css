@@ -1,0 +1,276 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    /* LIGHT MODE (Default) - Professional */
+    --color-bg: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-primary: #1E293B;
+    --color-primary-rgb: 30, 41, 59;
+    --color-accent: #8B5CF6;
+    --color-accent-rgb: 139, 92, 246;
+    --color-text-main: #0F172A;
+    --color-text-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-error: #EF4444;
+    --color-error-rgb: 239, 68, 68;
+    --color-success: #10B981;
+    --color-success-rgb: 16, 185, 129;
+    --color-warning: #F59E0B;
+    --color-warning-rgb: 245, 158, 11;
+
+    /* ROYAL ACCENTS */
+    --royal-gold: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+    --royal-emerald: linear-gradient(135deg, #10B981 0%, #059669 100%);
+    --royal-indigo: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%);
+    --royal-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.15);
+
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --glass-shadow: 0 10px 30px rgba(30, 41, 59, 0.08);
+
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.5rem;
+    --radius-full: 9999px;
+
+    --scrollbar-bg: #E2E8F0;
+    --scrollbar-hover: #CBD5E1;
+
+    --bg-overlay: rgba(240, 244, 248, 0.4);
+    /* Much lighter overlay since cards are opaque */
+}
+
+[data-theme='dark'] {
+    /* DARK MODE (Housan Style) */
+    --color-bg: #0F172A;
+    /* Deep Navy Background */
+    --color-surface: #1E293B;
+    /* Slightly Lighter Navy */
+    --color-primary: #38BDF8;
+    --color-primary-dark: #0EA5E9;
+    /* Darker Cyan */
+    /* Cyan/Light Blue Accent */
+    --color-primary-rgb: 56, 189, 248;
+    --color-accent: #38BDF8;
+    --color-text-main: #F8FAFC;
+    --color-text-muted: #94A3B8;
+    --color-border: #334155;
+    --color-error: #EF4444;
+    --color-error-rgb: 239, 68, 68;
+    --color-success: #10B981;
+    --color-success-rgb: 16, 185, 129;
+    --color-warning: #F59E0B;
+    --color-warning-rgb: 245, 158, 11;
+
+    --glass-bg: rgba(30, 41, 59, 0.85);
+    /* More opaque dark */
+    --glass-border: rgba(255, 255, 255, 0.15);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+
+    --scrollbar-bg: #1E293B;
+    --scrollbar-hover: #334155;
+
+    --bg-overlay: rgba(15, 23, 42, 0.6);
+    /* Lighter dark overlay */
+}
+
+/* Global Royal Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--color-primary), var(--color-accent));
+    border-radius: 10px;
+    border: 2px solid var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary-light);
+}
+
+body {
+    margin: 0;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-bg);
+    color: var(--color-text-main);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-text-main);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* Glassmorphism Utilities */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    border-radius: var(--radius-xl);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.15);
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+/* Common Button Styles */
+.btn-primary {
+    background: var(--color-primary);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-lg);
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-md);
+    letter-spacing: 0.025em;
+}
+
+.btn-primary:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-hover);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748B;
+}
+
+/* Fallback/Generic (if needed) */
+.auth-page-login,
+.auth-page-register {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url('./assets/images/auth-bg.png') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+}
+
+.auth-page-login::before,
+.auth-page-register::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgba(15, 23, 42, 0.2);
+}
+
+.auth-card {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 440px;
+    padding: 3rem 2.5rem;
+    margin: 1rem;
+    /* True Glassmorphism: Transparent with Blur */
+    background: rgba(255, 255, 255, 0.05);
+    /* Reduced opacity even further for clarity */
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+    border-radius: 1.5rem;
+    color: #fff;
+    /* Ensure text is white/light for readability on dark backgrounds or add overrides */
+}
+
+/* Specific text overrides for auth card to ensure readability on glass */
+.auth-card h2,
+.auth-card p,
+.auth-card label,
+.auth-card .auth-footer {
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    /* Stronger shadow for text pop on clear images */
+}
+
+.auth-card input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-weight: 500;
+}
+
+.auth-card input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.auth-card input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    outline: none;
+}
+
+[data-theme='dark'] .auth-card {
+    background: rgba(0, 0, 0, 0.2);
+    /* Dark transparent glass */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+/* Admin, Agent, Owner, Tenant Dashboard Backgrounds - Simple/No Image */
+.dashboard-admin-bg,
+.dashboard-agent-bg,
+.dashboard-owner-bg,
+.dashboard-tenant-bg {
+    background: none;
+}
+
+/* Ensure content is readable */
+.dashboard-container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Removed dashboard-container::before overlay */

@@ -1,0 +1,770 @@
+[
+  {
+    "_id": "6967aaaf590c059b7d33476a",
+    "username": "Myth disouza ",
+    "email": "myth@gmail.com",
+    "password": "$2b$10$ML3J93LKGQ5XNVFWiGrG9OW1I9C1ndlmAWhlImtbDpcQk2oI01.c.",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "7977114067",
+    "city": "Pune",
+    "__v": 0
+  },
+  {
+    "_id": "6967ab03590c059b7d33476d",
+    "username": "Sahil Desai ",
+    "email": "sahil45@gmail.com",
+    "password": "$2b$10$c2G/RU4zNxX5FpyGFtipCu9LKfMEgjOVWOfTbn8PlugHFaKOs3Wc.",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "7977460124",
+    "city": "Banglore ",
+    "__v": 0
+  },
+  {
+    "_id": "6967ab33590c059b7d334770",
+    "username": "Pramod Laxman Deshmukh",
+    "email": "pramod@gmail.com",
+    "password": "$2b$10$zSW9HAnBNCsmvRkIcRkDBexWRiHDTMA.HfiXyFnLij/UlnoIOTjFG",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9221696848",
+    "city": "Mumbai",
+    "__v": 0
+  },
+  {
+    "_id": "6967ab85590c059b7d334773",
+    "username": "PURV MANOJ PARTHE",
+    "email": "purv@gmail.com",
+    "password": "$2b$10$nc/Y4habTB3zYShebPRkyOBtWbKsjJJHqo.Md.B1CklJYRYf94CAa",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9221507741",
+    "city": "Navi Mumbai",
+    "__v": 0
+  },
+  {
+    "_id": "6967abd6590c059b7d334776",
+    "username": "LAXMAN PARBAT DHAMALE",
+    "email": "laxman@gmail.com",
+    "password": "$2b$10$vP5g0wtGZELY2RzLG8QXQuLF/6nHyxP/D43jA1INnKldmb6lf6BbG",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9221405304",
+    "city": "PANVEL",
+    "__v": 0
+  },
+  {
+    "_id": "6967abfc590c059b7d334779",
+    "username": "Shardul Dalvi",
+    "email": "dalvishardul2005@gmail.com",
+    "password": "$2b$10$4WcZ7wqq6F5TS2GjUd/yM.Yy1yW0j/GLLMiKpXBCmRrotyEqktBfO",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "8928520123",
+    "city": "Mumbai",
+    "__v": 0
+  },
+  {
+    "_id": "6967ac26590c059b7d33477c",
+    "username": "Rohan patil ",
+    "email": "Rohanpatil184@gmail.com",
+    "password": "$2b$10$q.sM4ZJfJywaxO1ARhARdOgIo1s.ySQxYF8wG9OZgbgaBl7.MWgeC",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "8355881414",
+    "city": "Nagpur",
+    "__v": 0
+  },
+  {
+    "_id": "6967ac60590c059b7d33477f",
+    "username": "Hemant Desai ",
+    "email": "Hemantdesai895@gmail.com",
+    "password": "$2b$10$ZgFIsuZSVoVkuTgOYQqnDenig8ZCOunA/LQMssaKjtqveLZQbOfXa",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9967803045",
+    "city": "Mumbai",
+    "__v": 0
+  },
+  {
+    "_id": "6967ac8b590c059b7d334782",
+    "username": "DINESH PARAB",
+    "email": "dinesh.parab@gmail.com",
+    "password": "$2b$10$Cd2kYIU0KrvmDAViEVczCOFZGLR0NyX/fl/aWJrdmrloDToTSY8S2",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9238755612",
+    "city": "Gujrat",
+    "__v": 0
+  },
+  {
+    "_id": "6967acb9590c059b7d334785",
+    "username": "Swayam shelke",
+    "email": "Swayam278@gmail.com",
+    "password": "$2b$10$0MN4BB/9itLIkvxeBgZub.g8VE3JJse3s5Co7w8haYEEVXye8zWdW",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9976803876",
+    "city": "Gujrat ",
+    "__v": 0
+  },
+  {
+    "_id": "6967aced590c059b7d334788",
+    "username": "Harsh yadav ",
+    "email": "Harshyadav543@gmail.com",
+    "password": "$2b$10$5lWJifMIpfE/k5EC2oEyC.6y3LxOJMGilPcineD7Mu1it4gzcmC6W",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9865473217",
+    "city": "Haryana ",
+    "__v": 0
+  },
+  {
+    "_id": "6967ad34590c059b7d33478b",
+    "username": "VIGHNESH SHARMA",
+    "email": "vighneshsharma2567@gmail.com",
+    "password": "$2b$10$rh66dUolGN.Syh3crQdMMOff7ifbfh8tSuRAqdRGlXXDcoDlJfek2",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "7021120684",
+    "city": "Kolkata",
+    "__v": 0
+  },
+  {
+    "_id": "6967ad6c590c059b7d33478e",
+    "username": "Devendra yadav ",
+    "email": "Yadavdevendra896@gmail.com",
+    "password": "$2b$10$iHajRdzsE0J0bRR99mmteukE6Us2qvOWkmvjZ13/2K2A3DK39Hdy6",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "mobile": "9867453208",
+    "city": "Madhyapradesh ",
+    "__v": 0
+  },
+  {
+    "_id": "6967add9590c059b7d334791",
+    "username": "Amit Mishra",
+    "email": "homekey@gmail.com",
+    "password": "$2b$10$jbY80cgmWK1moTkVaQcwvuNYipAKuKI9vNKW3nj1CxDbmyKnzzFNe",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "HomeKey Realtors",
+    "mobile": "9812345678",
+    "city": "Mumbai ",
+    "state": "Maharashtra",
+    "__v": 0
+  },
+  {
+    "_id": "6967ae16590c059b7d334794",
+    "username": "Rakesh Mehta",
+    "email": "primespace345@gmail.com",
+    "password": "$2b$10$tbLB6qnDshmT55qORWAIYObkGFEQi0NohEgBnCmQsLajrvYBLN/V.",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "Prime Space Realty",
+    "mobile": "9823456712",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "__v": 0
+  },
+  {
+    "_id": "6967ae8c590c059b7d334797",
+    "username": "Suresh Yadav",
+    "email": "urbannest@gmail.com",
+    "password": "$2b$10$gZT/eiMnTR/hPn6vleGnIOtqWwWxeh9nwydf10AG/xlF/8aRD4mki",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "UrbanNest Properties",
+    "mobile": "7082345176",
+    "city": "Bangalore ",
+    "state": "Karnataka",
+    "__v": 0
+  },
+  {
+    "_id": "6967aefb590c059b7d33479a",
+    "username": "Neha Kapoor",
+    "email": "saferent@gmail.com",
+    "password": "$2b$10$kGk4g8KgalSxrJpMMSnfROMj0jam9Pz1tVxUUlLNelHrPpgzVy4da",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "SafeRent Solutions",
+    "mobile": "9898765432",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "__v": 0
+  },
+  {
+    "_id": "6967af5a590c059b7d33479d",
+    "username": "Vikas Singh",
+    "email": "metrohomes@gmail.com",
+    "password": "$2b$10$NBkGjbgkFuqayC3W2O3miOLecVIbL/VuQkGEucsx0..qhpDMd6LgW",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "Metro Homes",
+    "mobile": "9765432189",
+    "city": "Noida",
+    "state": "Uttarpradesh",
+    "__v": 0
+  },
+  {
+    "_id": "6967b129590c059b7d3347a0",
+    "username": "Pankaj Mishra",
+    "email": "eliterentals@gmail.com",
+    "password": "$2b$10$hRsjRwSFhcFiQLC5NmY5o.bmz5R/Rr3PlUuWv4UwWB1ocvRtelYgW",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "Elite Rentals",
+    "mobile": "9871234567",
+    "city": "Gurgaon ",
+    "state": "Haryana",
+    "__v": 0
+  },
+  {
+    "_id": "6967b1bd590c059b7d3347a3",
+    "username": "Ankit Verma",
+    "email": "quicklease@gmail.com",
+    "password": "$2b$10$LslB217xXQwYV3ZMZsilnuifhksV.8IM1/26igHYRjy/R7Wz.rKuy",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "QuickLease Realty",
+    "mobile": "9811122334",
+    "city": "Indore",
+    "state": "MadhyaPradesh",
+    "__v": 0
+  },
+  {
+    "_id": "6967b25c590c059b7d3347a6",
+    "username": "Rajesh Pillai",
+    "email": "southside@gmail.com",
+    "password": "$2b$10$15dO.pVosBMSAP32PTeByOuxokV9/rjZ7XAxm.AC3lkFwu.xpyRSu",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "SouthSide Realtors",
+    "mobile": "9845671230",
+    "city": "Kochi",
+    "state": "Kerala",
+    "__v": 0
+  },
+  {
+    "_id": "6967b2e6590c059b7d3347a9",
+    "username": "Manoj Patel",
+    "email": "westend@gmail.com",
+    "password": "$2b$10$qSC/T9rDyW7M4wL7qwYmBuyRTYqrlWlPzEPEdB2z8HwvvzwYpB3H6",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "WestEnd Realty",
+    "mobile": "9825012345",
+    "city": "Ahmedabad ",
+    "state": "Gujrat",
+    "__v": 0
+  },
+  {
+    "_id": "6967b476590c059b7d3347ac",
+    "username": "Arjun Nair",
+    "email": "greenview@gmail.com",
+    "password": "$2b$10$3llAaYMgOQhrezHfy2nbSOQ7aIXzRs6.f5UhNB12QSLvFdQgd5bCm",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "GreenView Homes",
+    "mobile": "9966554433",
+    "city": "Trivandrum ",
+    "state": "Kerala",
+    "__v": 0
+  },
+  {
+    "_id": "6967b4d8590c059b7d3347af",
+    "username": "Imran Khan",
+    "email": "citylink@gmail.com",
+    "password": "$2b$10$weoSlismaLJGZKi99Kuzl.1c/lEPeYobAjaiuzTh4MwIZGEPNacBa",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "CityLink Realty",
+    "mobile": "9890123456",
+    "city": "Hyderabad ",
+    "state": "Telangana",
+    "__v": 0
+  },
+  {
+    "_id": "6967b51c590c059b7d3347b2",
+    "username": "Kunal Joshi",
+    "email": "easystay@gmail.com",
+    "password": "$2b$10$ffAk1IDQx.ZdckVOzKENau6TNwKeR8Fy0ApQLYKqIiuq/g04ryyOm",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "EasyStay Properties",
+    "mobile": "9874563210",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "__v": 0
+  },
+  {
+    "_id": "6967b65d590c059b7d3347b5",
+    "username": "Nitin Chawla",
+    "email": "rentsure@gmail.com",
+    "password": "$2b$10$A1hJh4krjrWI7t/idjUI4Ozi6TqXaL1Es38J2hhv4jqUkJOv0rkzm",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "Rentitsure",
+    "mobile": "9876548901",
+    "city": "Faridabad",
+    "state": "Haryana",
+    "__v": 0
+  },
+  {
+    "_id": "6967b769590c059b7d3347b8",
+    "username": "Sunil Das",
+    "email": "eastzone@gmail.com",
+    "password": "$2b$10$uD.ob.6M6j4XgVJ72Gb1MeK4Ahy17Vt5oJdbgGQn4nb5406gWAnWK",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "EastZone Realty",
+    "mobile": "9832112233",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "__v": 0
+  },
+  {
+    "_id": "6967ba8a590c059b7d3347bb",
+    "username": "Priyal parab",
+    "email": "priyal@gmail.com",
+    "password": "$2b$10$7FKKYSHoUmVy8nfduLpx5eaTKX6WO4Hh33/rfNqPvSzt9paEcreCu",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 0
+  },
+  {
+    "_id": "6967bad4590c059b7d3347be",
+    "username": "Kavya jadhav",
+    "email": "jadhav12kavya@gmail.com",
+    "password": "$2b$10$jV7Bbh.Frkdi/wZqXe4EnOaojZtsSVjzdaYqIoaoTtyDAMEYP9Ryu",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 0
+  },
+  {
+    "_id": "6967bb37590c059b7d3347c7",
+    "username": "Nidhika deshpande",
+    "email": "nidhika@gmail.com",
+    "password": "$2b$10$DLJ4dB5jc2JJNInb.sUu2.kYqO.avxr6EmBSqx.wxF/I2eV2AwVIu",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 0
+  },
+  {
+    "_id": "6967bb69590c059b7d3347ca",
+    "username": "Ayushi Lendhe",
+    "email": "ayushi.lendhe22@gmail.com",
+    "password": "$2b$10$dYEMZYZZ3RXvxIUrRIsNW.xg1P7Avbv/RMAzQH8DRRDWoEnrHBblu",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 0
+  },
+  {
+    "_id": "6967bbb4590c059b7d3347cd",
+    "username": "Sakshi Tirmale",
+    "email": "sakshi1905@gmail.com",
+    "password": "$2b$10$Dpfy9GtBke3.UBp98MTMqeQThW8AfULBX8XZT1wk2gJuOJpvA.EsG",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 0
+  },
+  {
+    "_id": "6967bbe3590c059b7d3347d0",
+    "username": "Arya Patil",
+    "email": "arya.jhc@gmail.com",
+    "password": "$2b$10$O5VraXA4hjLml5L6NTU4DO3rmLS6DnhrUX8zHyEebPhJ8YZcS9L36",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 21,
+    "preferences": {
+      "amenities": [],
+      "budgetMax": 1000000,
+      "budgetMin": 14800,
+      "locations": [
+        "Powai",
+        "Andheri West",
+        "Borivali East",
+        "kurla east",
+        "Borivali West",
+        "Thane West",
+        "Andheri East"
+      ],
+      "propertyTypes": [
+        "Independent House",
+        "Apartment",
+        "Commercial",
+        "PG / Hostel"
+      ]
+    },
+    "viewHistory": [
+      {
+        "propertyId": "69710aad8221d2c5f08d5501",
+        "_id": "6997fa2469a95cc7e0db5a4e",
+        "viewedAt": "2026-02-20T06:07:32.273Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d552d",
+        "_id": "6997f9db69a95cc7e0db5833",
+        "viewedAt": "2026-02-20T06:06:19.921Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d552d",
+        "_id": "6997f97b69a95cc7e0db5758",
+        "viewedAt": "2026-02-20T06:04:43.210Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5529",
+        "_id": "6990abfbb2b569344d03612f",
+        "viewedAt": "2026-02-14T17:08:11.102Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5529",
+        "_id": "6990abf2b2b569344d036041",
+        "viewedAt": "2026-02-14T17:08:02.213Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5527",
+        "_id": "6990abe6b2b569344d035e27",
+        "viewedAt": "2026-02-14T17:07:50.531Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5527",
+        "_id": "6990abddb2b569344d035de0",
+        "viewedAt": "2026-02-14T17:07:41.936Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5527",
+        "_id": "6990abb4b2b569344d035d29",
+        "viewedAt": "2026-02-14T17:07:00.556Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5507",
+        "_id": "6990aadfb2b569344d0356ec",
+        "viewedAt": "2026-02-14T17:03:27.263Z"
+      },
+      {
+        "propertyId": "6981b945e537ea861c9821cb",
+        "_id": "698f5b24f80b5ffc057a1d83",
+        "viewedAt": "2026-02-13T17:11:00.474Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "_id": "698f450b86f5eb64ae0fd498",
+        "viewedAt": "2026-02-13T15:36:43.654Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d551f",
+        "_id": "698f2f495b8d234528684f96",
+        "viewedAt": "2026-02-13T14:03:53.081Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "_id": "698cb47bf65e4ceb58c16d2f",
+        "viewedAt": "2026-02-11T16:55:23.111Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d550d",
+        "_id": "698b4a75934d42264ec409bf",
+        "viewedAt": "2026-02-10T15:10:45.574Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "_id": "69895bafc98b73e6bf8ea2e7",
+        "viewedAt": "2026-02-09T03:59:43.368Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5529",
+        "_id": "698766cfcb96f4f9710f869b",
+        "viewedAt": "2026-02-07T16:22:39.559Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5529",
+        "_id": "698766a5cb96f4f9710f8657",
+        "viewedAt": "2026-02-07T16:21:57.059Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d550d",
+        "_id": "698209ea6802918805a53942",
+        "viewedAt": "2026-02-03T14:44:58.485Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d550f",
+        "_id": "698208be6802918805a537e7",
+        "viewedAt": "2026-02-03T14:39:58.026Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d550b",
+        "_id": "698204636802918805a534eb",
+        "viewedAt": "2026-02-03T14:21:23.382Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d54f8",
+        "viewedAt": "2026-02-02T13:51:32.690Z",
+        "_id": "6980abe42bcefbb9b4237530"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d550b",
+        "viewedAt": "2026-02-03T14:21:16.692Z",
+        "_id": "6982045c6802918805a534bc"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5529",
+        "viewedAt": "2026-02-07T16:21:53.319Z",
+        "_id": "698766a1cb96f4f9710f85e0"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5529",
+        "viewedAt": "2026-02-07T16:21:54.221Z",
+        "_id": "698766a2cb96f4f9710f85f3"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "viewedAt": "2026-02-09T03:59:22.353Z",
+        "_id": "69895b9ac98b73e6bf8ea23e"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "viewedAt": "2026-02-09T03:59:23.353Z",
+        "_id": "69895b9bc98b73e6bf8ea259"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5515",
+        "viewedAt": "2026-02-10T15:28:27.351Z",
+        "_id": "698b4e9bb5806d4ff951d3fa"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5515",
+        "viewedAt": "2026-02-10T15:28:29.281Z",
+        "_id": "698b4e9db5806d4ff951d41d"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d550d",
+        "viewedAt": "2026-02-10T15:34:58.192Z",
+        "_id": "698b5022b5806d4ff951d545"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5527",
+        "viewedAt": "2026-02-10T15:43:37.542Z",
+        "_id": "698b5229b5806d4ff951d7b8"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5513",
+        "viewedAt": "2026-02-11T16:56:07.178Z",
+        "_id": "698cb4a7f65e4ceb58c16d87"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5517",
+        "viewedAt": "2026-02-11T16:56:23.841Z",
+        "_id": "698cb4b7f65e4ceb58c16e0e"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d551f",
+        "viewedAt": "2026-02-13T14:03:53.117Z",
+        "_id": "698f2f495b8d234528684faf"
+      },
+      {
+        "propertyId": "6981b945e537ea861c9821cb",
+        "viewedAt": "2026-02-13T17:11:00.502Z",
+        "_id": "698f5b24f80b5ffc057a1d9f"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5507",
+        "viewedAt": "2026-02-14T17:03:26.246Z",
+        "_id": "6990aadeb2b569344d0356b1"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5507",
+        "viewedAt": "2026-02-14T17:03:27.289Z",
+        "_id": "6990aadfb2b569344d035709"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5527",
+        "viewedAt": "2026-02-14T17:07:00.578Z",
+        "_id": "6990abb4b2b569344d035d4a"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5527",
+        "viewedAt": "2026-02-14T17:07:50.555Z",
+        "_id": "6990abe6b2b569344d035e4b"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d552d",
+        "viewedAt": "2026-02-20T06:04:43.246Z",
+        "_id": "6997f97b69a95cc7e0db5780"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5501",
+        "viewedAt": "2026-02-20T06:07:32.290Z",
+        "_id": "6997fa2469a95cc7e0db5a79"
+      }
+    ]
+  },
+  {
+    "_id": "6967bc5c590c059b7d3347d3",
+    "username": "Sonali Parthe",
+    "email": "Sonali@gmail.com",
+    "password": "$2b$10$LZ1q.OPw833HqlhJgtjyNOxvjjusJubHH7MaemRc3XUGP2ATwY.SO",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 0
+  },
+  {
+    "_id": "6967c160a7217e9df082f76d",
+    "username": "Super Admin",
+    "email": "admin@rentease.com",
+    "password": "$2b$10$X8NyU.SD9ixfDZN.mMRiQ.ev1cfjSz3k28k/nRF/9r0y2YEEGjdQu",
+    "role": "admin",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 1,
+    "preferences": {
+      "amenities": [],
+      "budgetMax": 1000000,
+      "budgetMin": 0,
+      "locations": [],
+      "propertyTypes": []
+    },
+    "viewHistory": []
+  },
+  {
+    "_id": "69686b75a25a2e459eea0d0c",
+    "username": "snehal",
+    "email": "snehal@gmail.com",
+    "password": "$2b$10$Fx3Kvk84HCx8y9m/XE72Se2miPPeWbLnll76enar7kxiPdBkVhypS",
+    "role": "tenant",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "__v": 1,
+    "viewHistory": [
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "_id": "6984ca6d94cd48f506782311",
+        "viewedAt": "2026-02-05T16:50:53.234Z"
+      },
+      {
+        "propertyId": "69710aad8221d2c5f08d5533",
+        "viewedAt": "2026-02-05T16:50:48.646Z",
+        "_id": "6984ca6894cd48f5067822f0"
+      }
+    ],
+    "preferences": {
+      "amenities": [],
+      "budgetMax": 1000000,
+      "budgetMin": 46840.8,
+      "locations": [
+        "Andheri West"
+      ],
+      "propertyTypes": [
+        "Independent House"
+      ]
+    }
+  },
+  {
+    "_id": "6970df60d162c8460bc18951",
+    "username": "nila",
+    "email": "nila@gmail.com",
+    "password": "$2b$10$2IVCZSIIx9kWlTqcXmjJt.n.B4C3FQVV3prPVe5UcOLtwKLzMG1fu",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "REJECTED",
+    "agencyName": "nila agency",
+    "mobile": "9234629469",
+    "city": "mumbai ",
+    "state": "maharashra",
+    "__v": 0
+  },
+  {
+    "_id": "698cd7ae6369a976c2d39c29",
+    "username": "abhishek tari",
+    "email": "abhishek@gmail.com",
+    "password": "$2b$10$hIdbCS4DYQrtWhNFngn0M.mhX.ToJRh2yQ7DYFwRkX01UWnfq/j8e",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "abhishek ",
+    "mobile": "4573047503",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "preferences": {
+      "locations": [],
+      "budgetMin": 0,
+      "budgetMax": 1000000,
+      "propertyTypes": [],
+      "amenities": []
+    },
+    "viewHistory": [],
+    "__v": 0
+  },
+  {
+    "_id": "698dedd2805b89ac9e4938fa",
+    "username": "Sahil",
+    "email": "sahil@owner.com",
+    "password": "$2b$10$OzvVhPRbXPLH2MmwYgR7EeZ82vGqnDSYMcAK6D1FYdjx72.VXMp3C",
+    "role": "owner",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "preferences": {
+      "locations": [],
+      "budgetMin": 0,
+      "budgetMax": 1000000,
+      "propertyTypes": [],
+      "amenities": []
+    },
+    "viewHistory": [],
+    "__v": 0
+  },
+  {
+    "_id": "698dedd2805b89ac9e4938fd",
+    "username": "Amit Shah",
+    "email": "amit@agent.com",
+    "password": "$2b$10$Ejul5pvxUpBmoWZ1C3RX1.nY.KACeDOP3I6qD0NpD3DKrHby7/Wpe",
+    "role": "agent",
+    "status": "active",
+    "agentStatus": "ACTIVE",
+    "agencyName": "Shah Real Estate",
+    "preferences": {
+      "locations": [],
+      "budgetMin": 0,
+      "budgetMax": 1000000,
+      "propertyTypes": [],
+      "amenities": []
+    },
+    "viewHistory": [],
+    "__v": 0
+  }
+]

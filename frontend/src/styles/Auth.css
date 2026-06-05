@@ -1,0 +1,387 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-bg);
+  font-family: 'Inter', sans-serif;
+  color: var(--color-text-main);
+  position: relative;
+  overflow-x: hidden;
+  padding: 40px 20px;
+}
+
+/* Backgrounds for Specific Pages */
+.auth-page-admin-login,
+.auth-page-agent-login,
+.auth-page-owner-login,
+.auth-page-tenant-login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('../assets/images/login_ultra_hd.png') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+.auth-page-agent-register,
+.auth-page-owner-register,
+.auth-page-tenant-register {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('../assets/images/register_ultra_hd.png') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+.auth-page-admin-login::before,
+.auth-page-agent-login::before,
+.auth-page-owner-login::before,
+.auth-page-tenant-login::before,
+.auth-page-agent-register::before,
+.auth-page-owner-register::before,
+.auth-page-tenant-register::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+}
+
+/* Auth Card - Premium Glassmorphism */
+.auth-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(25px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 2rem;
+  padding: 3.5rem;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: cardEntrance 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  z-index: 10;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle shine effect on card */
+.auth-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent);
+  transform: skewX(-25deg);
+  animation: shimmer 8s infinite;
+  pointer-events: none;
+}
+
+.auth-header {
+  margin-bottom: 2.5rem;
+}
+
+.auth-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 0.75rem;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  animation: fadeSlideUp 0.6s 0.2s forwards;
+}
+
+.auth-header p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  font-weight: 400;
+  opacity: 0;
+  animation: fadeSlideUp 0.6s 0.3s forwards;
+}
+
+/* Form Styles */
+.auth-form {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  opacity: 0;
+  animation: fadeSlideUp 0.6s 0.4s forwards;
+}
+
+.input-field {
+  position: relative;
+}
+
+.input-field label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0.6rem;
+  margin-left: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-toggle-icon {
+  position: absolute;
+  right: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  z-index: 10;
+}
+
+.password-toggle-icon:hover {
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.input-field input,
+.input-field select {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  outline: none;
+  backdrop-filter: blur(5px);
+}
+
+.input-field input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 400;
+}
+
+.input-field input:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.input-field input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 1rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-top: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.95);
+  color: #0f172a;
+  /* Dark text for contrast against white button */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  animation: fadeSlideUp 0.6s 0.5s forwards;
+}
+
+.auth-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent);
+  transform: translateX(-100%);
+  transition: 0.6s;
+}
+
+.auth-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #fff;
+}
+
+.auth-btn:hover::before {
+  transform: translateX(100%);
+}
+
+.auth-btn:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.auth-error,
+.success-msg {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  animation: shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.auth-error {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ffcccc;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.success-msg {
+  background: rgba(16, 185, 129, 0.2);
+  color: #ccffeb;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  animation: fadeSlideUp 0.4s ease forwards;
+}
+
+.auth-footer {
+  margin-top: 2.5rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  opacity: 0;
+  animation: fadeSlideUp 0.6s 0.6s forwards;
+}
+
+.auth-footer span {
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 6px;
+  position: relative;
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+.auth-footer span::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #fff;
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+
+.auth-footer span:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.auth-footer span:hover {
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+/* Animations */
+@keyframes cardEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    left: -100%;
+  }
+
+  20%,
+  100% {
+    left: 200%;
+  }
+}
+
+@keyframes shake {
+
+  10%,
+  90% {
+    transform: translate3d(-1px, 0, 0);
+  }
+
+  20%,
+  80% {
+    transform: translate3d(2px, 0, 0);
+  }
+
+  30%,
+  50%,
+  70% {
+    transform: translate3d(-4px, 0, 0);
+  }
+
+  40%,
+  60% {
+    transform: translate3d(4px, 0, 0);
+  }
+}
+
+/* Dark Mode Overrides (if card needs specific tweaking) */
+[data-theme='dark'] .auth-card {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+[data-theme='dark'] .input-field input {
+  background: rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+[data-theme='dark'] .input-field input:focus {
+  background: rgba(0, 0, 0, 0.5);
+  border-color: rgba(255, 255, 255, 0.6);
+}

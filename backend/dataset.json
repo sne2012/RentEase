@@ -1,0 +1,74 @@
+[
+    {
+        "bhk": 1,
+        "size": 500,
+        "location_score": 1,
+        "price": 15000
+    },
+    {
+        "bhk": 1,
+        "size": 600,
+        "location_score": 2,
+        "price": 18000
+    },
+    {
+        "bhk": 2,
+        "size": 800,
+        "location_score": 1,
+        "price": 25000
+    },
+    {
+        "bhk": 2,
+        "size": 900,
+        "location_score": 2,
+        "price": 30000
+    },
+    {
+        "bhk": 2,
+        "size": 950,
+        "location_score": 3,
+        "price": 35000
+    },
+    {
+        "bhk": 3,
+        "size": 1200,
+        "location_score": 1,
+        "price": 40000
+    },
+    {
+        "bhk": 3,
+        "size": 1300,
+        "location_score": 2,
+        "price": 50000
+    },
+    {
+        "bhk": 3,
+        "size": 1400,
+        "location_score": 3,
+        "price": 60000
+    },
+    {
+        "bhk": 1,
+        "size": 550,
+        "location_score": 3,
+        "price": 22000
+    },
+    {
+        "bhk": 2,
+        "size": 850,
+        "location_score": 2,
+        "price": 28000
+    },
+    {
+        "bhk": 3,
+        "size": 1500,
+        "location_score": 3,
+        "price": 70000
+    },
+    {
+        "bhk": 4,
+        "size": 2000,
+        "location_score": 3,
+        "price": 100000
+    }
+]

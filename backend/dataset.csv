@@ -1,0 +1,221 @@
+property_size_sqft,location,city,bedrooms,bathrooms,furnishing,amenities_count,property_type,monthly_rent
+880,Navi Mumbai,Mumbai,4,3,Unfurnished,8,PG,41000
+585,Navi Mumbai,Mumbai,1,1,Furnished,4,PG,32000
+757,Powai,Mumbai,3,2,Furnished,8,PG,49000
+1457,Powai,Mumbai,4,2,Unfurnished,6,PG,87000
+1090,Bandra,Mumbai,2,3,Unfurnished,8,Apartment,63000
+1477,Bandra,Mumbai,1,3,Furnished,1,PG,67000
+972,Powai,Mumbai,4,3,Semi-Furnished,8,Apartment,36000
+490,Thane,Mumbai,2,1,Semi-Furnished,7,PG,24000
+1131,Bandra,Mumbai,3,2,Furnished,3,PG,66000
+1151,Borivali,Mumbai,2,3,Unfurnished,5,Apartment,56000
+830,Navi Mumbai,Mumbai,1,3,Semi-Furnished,2,Independent House,46000
+1220,Andheri,Mumbai,3,3,Unfurnished,6,Independent House,46000
+843,Andheri,Mumbai,4,1,Unfurnished,7,PG,42000
+635,Bandra,Mumbai,1,3,Furnished,6,Independent House,29000
+1289,Bandra,Mumbai,1,2,Semi-Furnished,3,Independent House,60000
+1375,Navi Mumbai,Mumbai,1,2,Unfurnished,7,Independent House,64000
+1278,Navi Mumbai,Mumbai,4,3,Unfurnished,1,PG,49000
+1269,Andheri,Mumbai,3,3,Unfurnished,7,Apartment,45000
+1243,Bandra,Mumbai,1,3,Unfurnished,4,Apartment,68000
+477,Andheri,Mumbai,3,2,Semi-Furnished,8,Independent House,28000
+1176,Navi Mumbai,Mumbai,4,3,Furnished,2,Apartment,64000
+609,Andheri,Mumbai,4,1,Unfurnished,6,PG,23000
+1177,Powai,Mumbai,3,2,Unfurnished,3,Apartment,48000
+848,Andheri,Mumbai,3,3,Furnished,7,Apartment,54000
+562,Powai,Mumbai,1,2,Furnished,4,Independent House,37000
+1218,Borivali,Mumbai,3,3,Semi-Furnished,1,Independent House,74000
+876,Borivali,Mumbai,4,1,Unfurnished,5,Apartment,49000
+788,Powai,Mumbai,1,3,Furnished,1,Apartment,50000
+497,Powai,Mumbai,4,3,Unfurnished,4,Independent House,29000
+1225,Navi Mumbai,Mumbai,4,3,Unfurnished,2,Independent House,69000
+455,Bandra,Mumbai,2,3,Furnished,2,Apartment,26000
+760,Bandra,Mumbai,4,1,Semi-Furnished,3,PG,45000
+515,Powai,Mumbai,1,1,Unfurnished,6,Independent House,23000
+1104,Powai,Mumbai,2,2,Semi-Furnished,3,Apartment,61000
+1264,Bandra,Mumbai,1,2,Semi-Furnished,6,PG,75000
+659,Powai,Mumbai,1,1,Semi-Furnished,7,Independent House,32000
+540,Borivali,Mumbai,3,2,Unfurnished,7,PG,24000
+872,Bandra,Mumbai,2,2,Semi-Furnished,5,Apartment,53000
+590,Thane,Mumbai,1,2,Furnished,3,PG,29000
+1057,Bandra,Mumbai,3,2,Semi-Furnished,7,Apartment,45000
+543,Borivali,Mumbai,4,1,Semi-Furnished,7,Independent House,35000
+615,Borivali,Mumbai,1,1,Semi-Furnished,8,Apartment,30000
+1380,Thane,Mumbai,4,1,Semi-Furnished,7,PG,75000
+1215,Navi Mumbai,Mumbai,4,1,Unfurnished,1,Apartment,64000
+1248,Borivali,Mumbai,4,1,Unfurnished,4,Independent House,59000
+1417,Borivali,Mumbai,1,3,Unfurnished,3,Independent House,76000
+689,Navi Mumbai,Mumbai,3,2,Furnished,3,Apartment,35000
+1195,Navi Mumbai,Mumbai,4,2,Unfurnished,5,Apartment,53000
+545,Bandra,Mumbai,2,1,Furnished,4,Apartment,34000
+873,Andheri,Mumbai,4,2,Furnished,1,Independent House,57000
+719,Andheri,Mumbai,3,3,Unfurnished,1,Apartment,33000
+966,Borivali,Mumbai,4,3,Furnished,8,Independent House,54000
+1024,Borivali,Mumbai,4,1,Semi-Furnished,1,Apartment,43000
+1289,Thane,Mumbai,4,1,Furnished,4,Apartment,72000
+624,Powai,Mumbai,4,3,Semi-Furnished,3,Apartment,38000
+1416,Powai,Mumbai,3,2,Unfurnished,8,Apartment,59000
+494,Andheri,Mumbai,1,3,Semi-Furnished,1,Apartment,20000
+1027,Bandra,Mumbai,3,1,Semi-Furnished,3,Apartment,55000
+1379,Borivali,Mumbai,3,1,Semi-Furnished,1,Apartment,76000
+1118,Thane,Mumbai,3,3,Semi-Furnished,8,Apartment,68000
+1157,Bandra,Mumbai,4,2,Semi-Furnished,2,Apartment,45000
+603,Navi Mumbai,Mumbai,2,1,Semi-Furnished,8,Apartment,29000
+1255,Borivali,Mumbai,1,2,Semi-Furnished,7,PG,46000
+799,Powai,Mumbai,2,1,Furnished,3,Independent House,51000
+540,Powai,Mumbai,2,2,Semi-Furnished,1,Independent House,24000
+1454,Bandra,Mumbai,2,3,Furnished,8,PG,61000
+408,Bandra,Mumbai,4,2,Semi-Furnished,5,Independent House,22000
+1099,Borivali,Mumbai,4,2,Furnished,8,PG,45000
+1237,Bandra,Mumbai,1,3,Unfurnished,4,Independent House,59000
+1397,Bandra,Mumbai,2,2,Semi-Furnished,2,Independent House,54000
+1265,Powai,Mumbai,4,1,Unfurnished,4,PG,48000
+565,Borivali,Mumbai,3,1,Semi-Furnished,4,PG,33000
+1243,Powai,Mumbai,3,2,Furnished,8,Independent House,68000
+1096,Navi Mumbai,Mumbai,3,2,Furnished,5,PG,63000
+774,Powai,Mumbai,4,1,Furnished,8,PG,50000
+1368,Navi Mumbai,Mumbai,4,2,Unfurnished,8,PG,62000
+969,Navi Mumbai,Mumbai,4,1,Furnished,7,Apartment,42000
+1427,Borivali,Mumbai,3,1,Semi-Furnished,2,PG,86000
+974,Thane,Mumbai,4,1,Unfurnished,2,PG,44000
+1018,Thane,Mumbai,1,1,Furnished,7,PG,57000
+504,Andheri,Mumbai,4,2,Furnished,3,PG,27000
+1260,Borivali,Mumbai,1,3,Semi-Furnished,4,Apartment,71000
+571,Thane,Mumbai,1,3,Semi-Furnished,2,Apartment,24000
+1218,Bandra,Mumbai,1,3,Unfurnished,2,Independent House,59000
+506,Powai,Mumbai,3,3,Unfurnished,2,PG,25000
+1302,Thane,Mumbai,3,2,Furnished,2,Independent House,62000
+718,Borivali,Mumbai,1,2,Unfurnished,8,PG,40000
+1168,Powai,Mumbai,2,3,Semi-Furnished,5,PG,55000
+1127,Powai,Mumbai,4,2,Furnished,4,Independent House,54000
+771,Powai,Mumbai,1,1,Unfurnished,5,PG,46000
+1132,Bandra,Mumbai,1,2,Unfurnished,5,Independent House,48000
+770,Powai,Mumbai,2,3,Furnished,5,Independent House,41000
+852,Andheri,Mumbai,3,3,Semi-Furnished,7,PG,34000
+584,Bandra,Mumbai,3,3,Semi-Furnished,3,Apartment,25000
+1197,Thane,Mumbai,3,2,Unfurnished,1,PG,61000
+1338,Borivali,Mumbai,4,2,Unfurnished,8,Independent House,66000
+805,Bandra,Mumbai,4,2,Semi-Furnished,8,PG,41000
+1359,Thane,Mumbai,1,1,Unfurnished,4,Independent House,48000
+474,Navi Mumbai,Mumbai,2,1,Semi-Furnished,3,Independent House,28000
+563,Bandra,Mumbai,3,1,Furnished,5,PG,38000
+1495,Borivali,Mumbai,4,1,Unfurnished,3,Apartment,52000
+1323,Andheri,Mumbai,1,1,Unfurnished,2,Independent House,48000
+1446,Thane,Mumbai,1,2,Furnished,1,Independent House,90000
+1209,Andheri,Mumbai,2,3,Semi-Furnished,5,PG,73000
+859,Borivali,Mumbai,4,1,Semi-Furnished,1,PG,35000
+758,Bandra,Mumbai,4,2,Semi-Furnished,1,PG,32000
+1054,Navi Mumbai,Mumbai,1,1,Semi-Furnished,2,Apartment,39000
+1064,Andheri,Mumbai,3,2,Furnished,7,PG,53000
+1213,Powai,Mumbai,4,2,Unfurnished,4,PG,70000
+1341,Thane,Mumbai,3,1,Unfurnished,7,Independent House,46000
+1348,Borivali,Mumbai,2,1,Semi-Furnished,7,Apartment,60000
+694,Andheri,Mumbai,4,3,Furnished,6,Apartment,29000
+1396,Andheri,Mumbai,4,1,Unfurnished,5,Independent House,57000
+1021,Andheri,Mumbai,2,1,Unfurnished,6,Independent House,37000
+632,Powai,Mumbai,1,3,Furnished,3,Independent House,31000
+587,Navi Mumbai,Mumbai,2,3,Furnished,4,Independent House,27000
+569,Thane,Mumbai,4,1,Unfurnished,5,Independent House,19000
+739,Navi Mumbai,Mumbai,3,1,Furnished,1,PG,47000
+946,Powai,Mumbai,4,1,Semi-Furnished,2,PG,46000
+1455,Powai,Mumbai,4,3,Unfurnished,6,Independent House,74000
+1205,Borivali,Mumbai,4,2,Furnished,1,Independent House,50000
+628,Andheri,Mumbai,3,2,Semi-Furnished,2,Independent House,38000
+629,Bandra,Mumbai,3,2,Semi-Furnished,6,Independent House,37000
+507,Borivali,Mumbai,1,1,Semi-Furnished,1,Independent House,28000
+1156,Andheri,Mumbai,1,1,Furnished,7,Apartment,51000
+1088,Borivali,Mumbai,3,1,Furnished,4,Apartment,55000
+1277,Borivali,Mumbai,2,2,Semi-Furnished,8,Apartment,63000
+1492,Andheri,Mumbai,3,2,Semi-Furnished,7,PG,66000
+1251,Andheri,Mumbai,4,1,Semi-Furnished,6,PG,58000
+634,Navi Mumbai,Mumbai,1,2,Furnished,6,PG,37000
+888,Powai,Mumbai,3,3,Semi-Furnished,7,Independent House,55000
+1226,Borivali,Mumbai,1,1,Unfurnished,6,Independent House,67000
+1063,Andheri,Mumbai,3,1,Furnished,4,Apartment,50000
+653,Navi Mumbai,Mumbai,2,1,Furnished,7,Apartment,38000
+1381,Thane,Mumbai,1,2,Unfurnished,1,PG,58000
+734,Andheri,Mumbai,4,1,Furnished,5,Apartment,38000
+636,Bandra,Mumbai,2,1,Unfurnished,3,PG,27000
+1424,Borivali,Mumbai,3,3,Furnished,2,PG,89000
+449,Bandra,Mumbai,3,1,Semi-Furnished,6,Apartment,26000
+881,Powai,Mumbai,3,3,Semi-Furnished,4,Apartment,52000
+779,Andheri,Mumbai,3,3,Semi-Furnished,6,PG,32000
+1380,Thane,Mumbai,1,2,Furnished,5,PG,65000
+853,Powai,Mumbai,1,1,Unfurnished,2,PG,37000
+683,Borivali,Mumbai,1,1,Semi-Furnished,7,Apartment,35000
+983,Navi Mumbai,Mumbai,1,3,Furnished,1,PG,52000
+1478,Andheri,Mumbai,4,3,Semi-Furnished,2,Apartment,58000
+944,Andheri,Mumbai,1,2,Unfurnished,7,Apartment,35000
+446,Navi Mumbai,Mumbai,3,1,Unfurnished,5,PG,17000
+467,Powai,Mumbai,1,2,Furnished,6,PG,22000
+479,Bandra,Mumbai,3,3,Furnished,1,Apartment,28000
+1184,Andheri,Mumbai,1,2,Semi-Furnished,4,Apartment,71000
+512,Borivali,Mumbai,3,1,Unfurnished,1,Independent House,27000
+464,Borivali,Mumbai,3,1,Furnished,3,Independent House,28000
+685,Bandra,Mumbai,2,3,Furnished,1,PG,37000
+913,Powai,Mumbai,4,3,Furnished,8,PG,55000
+581,Thane,Mumbai,1,1,Semi-Furnished,1,PG,26000
+696,Thane,Mumbai,2,3,Semi-Furnished,8,Apartment,27000
+1136,Borivali,Mumbai,4,1,Furnished,7,Independent House,73000
+632,Bandra,Mumbai,3,3,Semi-Furnished,6,Independent House,30000
+1126,Bandra,Mumbai,1,3,Unfurnished,5,Independent House,60000
+1262,Borivali,Mumbai,2,3,Unfurnished,3,Apartment,46000
+494,Bandra,Mumbai,2,1,Furnished,7,Independent House,31000
+1012,Navi Mumbai,Mumbai,4,3,Unfurnished,5,Apartment,44000
+1295,Bandra,Mumbai,2,3,Unfurnished,8,Independent House,45000
+1028,Powai,Mumbai,1,3,Semi-Furnished,6,Independent House,50000
+1368,Navi Mumbai,Mumbai,3,3,Furnished,3,Independent House,54000
+511,Thane,Mumbai,4,1,Unfurnished,4,Apartment,17000
+600,Andheri,Mumbai,2,2,Furnished,4,Apartment,30000
+452,Powai,Mumbai,3,1,Unfurnished,5,Independent House,21000
+1048,Bandra,Mumbai,4,3,Unfurnished,5,Independent House,42000
+434,Navi Mumbai,Mumbai,3,3,Semi-Furnished,8,Independent House,26000
+1266,Navi Mumbai,Mumbai,1,3,Furnished,6,PG,69000
+947,Navi Mumbai,Mumbai,3,2,Furnished,6,Apartment,57000
+567,Andheri,Mumbai,4,2,Furnished,3,Apartment,38000
+1062,Thane,Mumbai,3,2,Semi-Furnished,2,PG,52000
+518,Navi Mumbai,Mumbai,4,1,Semi-Furnished,5,PG,31000
+493,Borivali,Mumbai,4,2,Semi-Furnished,4,Apartment,20000
+466,Navi Mumbai,Mumbai,4,3,Furnished,2,Apartment,23000
+1024,Andheri,Mumbai,4,2,Unfurnished,7,PG,37000
+888,Navi Mumbai,Mumbai,1,1,Furnished,6,PG,39000
+1085,Andheri,Mumbai,2,1,Semi-Furnished,7,Independent House,56000
+1176,Borivali,Mumbai,4,2,Semi-Furnished,8,Independent House,61000
+564,Thane,Mumbai,2,2,Semi-Furnished,5,PG,29000
+1428,Bandra,Mumbai,2,3,Furnished,6,PG,87000
+1155,Andheri,Mumbai,2,1,Furnished,3,Independent House,60000
+672,Andheri,Mumbai,4,1,Semi-Furnished,8,Apartment,29000
+526,Andheri,Mumbai,2,3,Unfurnished,6,Apartment,26000
+853,Borivali,Mumbai,4,3,Furnished,5,Apartment,47000
+1308,Bandra,Mumbai,3,1,Unfurnished,2,Apartment,51000
+1332,Powai,Mumbai,1,1,Semi-Furnished,3,PG,59000
+1354,Bandra,Mumbai,1,1,Unfurnished,7,Independent House,54000
+1415,Powai,Mumbai,4,3,Furnished,6,Independent House,60000
+618,Bandra,Mumbai,1,3,Furnished,1,Apartment,34000
+1446,Bandra,Mumbai,2,1,Unfurnished,2,Independent House,60000
+815,Navi Mumbai,Mumbai,3,3,Unfurnished,4,PG,30000
+810,Thane,Mumbai,1,3,Unfurnished,8,PG,46000
+995,Thane,Mumbai,2,1,Semi-Furnished,5,Apartment,42000
+1297,Navi Mumbai,Mumbai,4,1,Semi-Furnished,5,PG,71000
+961,Borivali,Mumbai,4,1,Semi-Furnished,4,PG,43000
+1395,Borivali,Mumbai,4,3,Unfurnished,4,PG,53000
+441,Andheri,Mumbai,3,2,Unfurnished,1,PG,19000
+797,Andheri,Mumbai,3,2,Unfurnished,8,Independent House,41000
+1272,Thane,Mumbai,1,3,Semi-Furnished,3,Apartment,78000
+873,Bandra,Mumbai,3,3,Unfurnished,2,PG,32000
+712,Thane,Mumbai,4,2,Semi-Furnished,6,Apartment,41000
+851,Borivali,Mumbai,2,3,Semi-Furnished,8,PG,45000
+892,Borivali,Mumbai,2,2,Furnished,5,Apartment,56000
+1300,Navi Mumbai,Mumbai,1,1,Furnished,2,Independent House,60000
+958,Thane,Mumbai,4,2,Semi-Furnished,4,Apartment,37000
+533,Borivali,Mumbai,4,3,Unfurnished,1,PG,21000
+720,Powai,Mumbai,1,2,Semi-Furnished,8,Independent House,40000
+747,Thane,Mumbai,2,2,Semi-Furnished,4,Apartment,34000
+1082,Powai,Mumbai,4,3,Furnished,5,Apartment,69000
+1172,Borivali,Mumbai,4,1,Furnished,3,Independent House,69000
+736,Thane,Mumbai,2,2,Furnished,2,Independent House,41000
+1115,Navi Mumbai,Mumbai,4,2,Unfurnished,3,PG,43000
+757,Thane,Mumbai,2,3,Semi-Furnished,7,Apartment,38000
+791,Borivali,Mumbai,1,3,Semi-Furnished,4,PG,39000
+1034,Navi Mumbai,Mumbai,1,1,Semi-Furnished,5,Independent House,54000
+479,Thane,Mumbai,3,3,Unfurnished,1,PG,19000
